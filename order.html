@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Confirmation</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 flex items-center justify-center min-h-screen font-sans">
+
+  <div class="max-w-[900px] w-full bg-white shadow-lg rounded-lg overflow-hidden flex flex-col md:flex-row">
+      
+
+ <!-- Left Section -->
+    <div class="p-6 space-y-6  w-full md:w-1/2">
+
+      <!-- Product Detail -->
+      <div class="bg-gray-50 p-4 rounded-xl shadow-sm">
+        <h2 class="font-semibold text-gray-800 mb-3">Product Detail</h2>
+        <div class="flex items-center gap-4">
+          <img src="image/book.jpeg" alt="book" class="w-16 h-16 object-cover rounded-lg">
+          <div>
+            <p class="text-sm text-[#5F27CD]">Novel</p>
+            <p class="text-sm font-medium text-gray-800">It End With Us, Author: Colleen Hoover</p>
+            <p class="text-sm font-semibold mt-1">#15000</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Payment Details -->
+      <div class="bg-gray-50 p-4 rounded-xl shadow-sm">
+        <h2 class="font-semibold text-gray-800 mb-3">Payment Details</h2>
+        <div class="space-y-2 text-sm">
+          <div class="flex justify-between"><span>Total Shopping</span><span>#15000</span></div>
+          <div class="flex justify-between text-purple-500"><span>Shipping</span><span>#2500</span></div>
+          <div class="border-t pt-2 flex justify-between font-semibold text-gray-800">
+            <span>Subtotal</span><span>#17500</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Items in cart -->
+      <div class="bg-gray-50 p-4 rounded-xl">
+        <h2 class="font-semibold text-gray-800 mb-3">Items in your cart</h2>
+        <div class="flex items-center gap-4">
+          <img src="image/book.jpeg" alt="book" class="w-16 h-16 object-cover rounded-lg">
+          <div>
+            <p class="text-sm text-[#5F27CD]">Novel</p>
+            <p class="text-sm font-medium text-gray-800">It End With Us, Author: Colleen Hoover</p>
+            <p class="text-sm font-semibold mt-1">#15000</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Section -->
+    <div class="w-1/2 bg-white flex flex-col">
+      <!-- Header -->
+      <div class="p-6 flex items-center space-x-2">
+        <img src="image/image.png" alt="GetBooks Logo" class="w-[26.27px] h-[42px]" />
+        <span class="font-semibold text-lg text-[#5F27CD]">GetBooks</span>
+      </div>
+
+      <!-- Image -->
+      <div class="flex justify-center">
+       <img src="image/order.jpg" alt="Shopping cart"
+         class="object-cover h-[250px] rounded-xl mb-6">
+      </div>
+
+      <!-- Confirmation -->
+      <div class="p-6">
+        <h1 class="text-2xl font-bold text-[#5F27CD]">Your Order is Confirmed</h1>
+        <p class="mt-4 text-gray-700">Hi Dayo,</p>
+        <p class="mt-2 text-gray-600 text-sm leading-relaxed">
+          Thank you for shopping with <span class="text-[#5F27CD]">GetBooks!</span> Here are your order details:
+        </p>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
+
